@@ -34,7 +34,6 @@ Currently, SDK supports:
 
 ### Tutorials
 
-- [[History Version&Upgrade Guide]]
 - [[Getting Started]]
 - [[Mediation Guide]]
     + [[Facebook Mediation Guide]]
@@ -80,7 +79,6 @@ Currently, SDK supports:
 
 ### 教程
 
-- [[历史版本&升级指南]]
 - [[新手入门]]
 - [[聚合指南]]
     + [[Facebook聚合指南]]
