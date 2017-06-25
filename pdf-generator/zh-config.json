@@ -1,0 +1,19 @@
+{
+  "lang_md_files" : [
+    "新手入门.md",
+    "聚合指南.md",
+    "Facebook聚合指南.md",
+    "AdMob聚合指南.md",
+    "SDK初始化.md",
+    "横幅广告.md",
+    "插屏广告.md",
+    "原生广告.md",
+    "原生广告模板.md",
+    "常见问题.md"
+  ],
+  "next_step":"后续步骤",
+  "api_reference_title":"API 说明",
+  "api_reference":"../1.5/API-说明-1.x.md",
+  "output_file":"广告SDK接入指南.pdf",
+  "md_dir":"../tutorial-zh"
+}

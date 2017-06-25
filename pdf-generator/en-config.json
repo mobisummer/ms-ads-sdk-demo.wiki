@@ -1,0 +1,19 @@
+{
+  "lang_md_files" : [
+    "Getting-Started.md",
+    "Mediation-Guide.md",
+    "Facebook-Mediation-Guide.md",
+    "AdMob-Mediation-Guide.md",
+    "Initialize-SDK.md",
+    "Banners.md",
+    "Interstitial.md",
+    "Native-Ads.md",
+    "Native-Ads-Template.md",
+    "FAQ.md"
+  ],
+  "next_step":"Next Steps",
+  "api_reference_title":"API Reference",  
+  "api_reference":"../1.5/API-Reference-1.x.md",
+  "output_file":"Ads_SDK_Integration_Guide.pdf",
+  "md_dir":"../tutorial-en"
+}

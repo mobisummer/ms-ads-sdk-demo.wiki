@@ -1,0 +1,56 @@
+## Integration Guide
+
+> Note: Be sure that SDK is **initialzed** correctly, see [[Initialize SDK]].
+
+Banner ad is provided to dvelopers in the form of Android `View`. Developers can set its placement and size with great flexibility.
+
+Example codes are listed below, for a complete example please refer to **[BannerFragment.java][banner-java]**
+
+```java
+final BannerAdView adView = new BannerAdView(MainActivity.this);
+adView.setAdListener(new AdListener() {
+    @Override
+    public void onAdLoaded(Ad ad) {
+    }
+    @Override
+    public void onAdClosed(Ad ad) {
+    }
+    @Override
+    public void onAdShowed(Ad ad) {
+    }
+    @Override
+    public void onAdClicked(Ad ad) {
+    }
+    @Override
+    public void onAdError(Ad ad, AdError adError) {
+    }
+});
+AdRequest adRequest = AdRequest.newBuilder()
+        .placementId(<PlacementId>)
+        .build();
+adView.loadAd(adRequest);
+```
+
+> NOTE:
+
+> 1. Banner ads only support using API via source-code. **Banner ads do not support using API through direct configuration in xml file**
+
+> 2. `<PlacementId>` is a unique id for the ad placement, please get it from mobisummer account manage console or your BD
+
+## DEMO
+
+Once you run the [demo project][demo-project-link] and show the banner ad, you should see something like this:
+
+![banner-example](https://github.com/mobisummer/ms-ads-sdk-demo/wiki/banner-example.png)
+
+## Next Steps
+
+- Follow our guide on [[Interstitial]] to add interstitial ads in your app.
+
+- See [[FAQ]] to know about the frequently asked questions.
+
+- See [[API reference]] to explore all APIs in Ad SDK.
+
+
+[banner-java]: https://github.com/mobisummer/ms-ads-sdk-demo/blob/master/app/src/main/java/com/mbs/sdk/rich/ads/sample/BannerFragment.java
+[demo-project-link]: https://github.com/mobisummer/ms-ads-sdk-demo

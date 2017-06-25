@@ -1,0 +1,58 @@
+## Set up the SDK
+
+> SDK requires Android SDK level **14 or above**.
+
+### Android Studio / Gradle (Highly recommended)
+
+> If you employ Eclipse as the development environment, please go to [Eclipse](#eclipse)
+
+Add the following `repositories` info to project section in `build.gradle` file, more details in **[build.gradle][global-gradle]**
+
+```gradle
+repositories {
+    maven {
+        url 'https://raw.githubusercontent.com/mobisummer/ms-ads-maven-repository/master'
+    }
+}
+```
+
+Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle]**
+
+```gradle
+dependencies {
+    compile 'com.mbs.sdk.rich.ads:msads:1.5.+'
+}
+```
+
+### Eclipse
+
+> Note: If you use Android Studio, you can skip this section.
+
+1. Download Ad SDK from **[HERE][ms-ads-maven-repository-link]**
+
+2. Decompress the aar file and get the following directory layout:
+
+    ```
+    msads_xxx.aar
+        |--(Directories)
+        |--AndroidManifest.xml
+        |--proguard.txt
+        |--classes.jar
+    ```
+
+3. Rename `classes.jar` to `msads.jar`, and move it into `libs` directory.
+
+4. Merge `AndroidManifest.xml` into the one of developer's project.
+
+5. Merge `proguard.txt` into `proguard.pro` of the developer's project.
+
+## Next Steps
+
+- See [[Mediation Guide]] to know about how to integrate ad from Facebook and AdMob.
+
+- Follow our guide on [[Initialize SDK]] to start sdk integration.
+
+
+[ms-ads-maven-repository-link]: https://github.com/mobisummer/ms-ads-maven-repository
+[global-gradle]: https://github.com/mobisummer/ms-ads-sdk-demo/blob/master/build.gradle#L22-L24
+[app-gradle]: https://github.com/mobisummer/ms-ads-sdk-demo/blob/master/app/build.gradle#L42
