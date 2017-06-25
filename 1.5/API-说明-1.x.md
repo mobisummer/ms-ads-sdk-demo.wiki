@@ -56,7 +56,7 @@ public Builder displayInWindow()
 public Builder splashMode()
 ```
 
-**使用**: 设置为闪屏模式，几秒钟之后自动消失。
+**使用**: 设置为闪屏模式，5秒钟之后自动消失。
 
 
 
