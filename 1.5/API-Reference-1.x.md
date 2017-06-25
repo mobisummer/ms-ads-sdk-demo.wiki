@@ -40,6 +40,25 @@ public Builder placementId(String placementId)
 
 **Return Value**: `AdRequest.Builder` object
 
+
+***
+
+```java
+public Builder displayInWindow()
+```
+
+**Instruction**: Set ad display in float window. 
+
+
+***
+
+```java
+public Builder splashMode()
+```
+
+**Instruction**: Set ad with splash mode, which will dispear in several seconds.
+
+
 ***
 
 ```java

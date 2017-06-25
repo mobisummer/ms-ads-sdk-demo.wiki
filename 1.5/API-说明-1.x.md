@@ -40,6 +40,26 @@ public Builder placementId(String placementId)
 
 **返回值**: `AdRequest.Builder`实例对象
 
+
+***
+
+```java
+public Builder displayInWindow()
+```
+
+**介绍**: 设置管搞展示在悬浮窗中。
+
+
+***
+
+```java
+public Builder splashMode()
+```
+
+**使用**: 设置为闪屏模式，几秒钟之后自动消失。
+
+
+
 ***
 
 ```java
