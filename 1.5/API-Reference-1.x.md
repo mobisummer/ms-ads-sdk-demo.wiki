@@ -56,7 +56,7 @@ public Builder displayInWindow()
 public Builder splashMode()
 ```
 
-**Instruction**: Set ad with splash mode, which will dispear in several seconds.
+**Instruction**: Set ad with splash mode, which will dispear in 5 seconds.
 
 
 ***
