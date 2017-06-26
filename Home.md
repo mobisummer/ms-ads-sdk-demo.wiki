@@ -36,8 +36,6 @@ Currently, SDK supports:
 
 - [[Getting Started]]
 - [[Mediation Guide]]
->   + [[Facebook Mediation Guide]]
->   + [[AdMob Mediation Guide]]
 - [[Initialize SDK]]
 - [[Banners]]
 - [[Interstitial]]
@@ -81,8 +79,6 @@ Currently, SDK supports:
 
 - [[新手入门]]
 - [[聚合指南]]
->   + [[Facebook聚合指南]]
->   + [[AdMob聚合指南]]
 - [[SDK初始化]]
 - [[横幅广告]]
 - [[插屏广告]]
