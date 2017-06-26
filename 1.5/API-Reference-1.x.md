@@ -310,17 +310,6 @@ public List<Image> getCovers()
 
 > Note: `getCover()` and `getCovers()` are used to receive cover images. If one cover image is returned, then you can get the same cover image information from these two interfaces. If multiple images are returned, you can get one of the images with `getCover()`, and all images with `getCovers()`. Developers use `getCovers()`, when they hope to show multiple covers or that they can choose the most suitable cover from multiple images.      
 
-***
-
-```java
-public View getAdMarkView()
-```
-
-**Instruction**: Get MS Ad mark view。
-
-**Return Value**: MS Ad mark `View` object.
-
-> Note：　MS ad mark is used to identify the ad comes from MS. developer must add the mark to the native ad (suggest in some corner), or their pub will not be approved.
 
 ***
 
