@@ -48,8 +48,6 @@ dependencies {
 
 ## Next Steps
 
-- See [[Mediation Guide]] to know about how to integrate ad from Facebook and AdMob.
-
 - Follow our guide on [[Initialize SDK]] to start sdk integration.
 
 

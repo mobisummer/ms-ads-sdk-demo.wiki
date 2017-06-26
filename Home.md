@@ -35,7 +35,6 @@ Currently, SDK supports:
 ### Tutorials
 
 - [[Getting Started]]
-- [[Mediation Guide]]
 - [[Initialize SDK]]
 - [[Banners]]
 - [[Interstitial]]
@@ -78,7 +77,6 @@ Currently, SDK supports:
 ### 教程
 
 - [[新手入门]]
-- [[聚合指南]]
 - [[SDK初始化]]
 - [[横幅广告]]
 - [[插屏广告]]

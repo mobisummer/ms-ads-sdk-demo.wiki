@@ -4,32 +4,6 @@
 
 Check if Ad SDK is implemented according to the steps described in the document, including `AndroidManifest.xml` configuration, use of initialization interface, use of each ad interface and whether a correct `placement id` for corresponding ad type is used. 
 
-### About Mediation
-
-Ad SDK currently supports ads from Facebook, Google and Mobisummer, and will select ads based on certain strategy and return to users for display. If you want to display ads from a specific source, your test client-side device should satisfy the following requirements on top of certain configuration requirements for SDK backend.
-
-#### Facebook
-
-Be sure:
-
-1. Integrate **the latest version of Facebook Audience Network SDK** in your developing application.
-
-2. Install **the latest version Facebook app** in your test device.
-
-3. Sign in **a facebook account** in Facebook app.
-
-> More refer to [[Facebook Mediation Guide]].
-
-#### AdMob
-
-Be sure:
-
-1. Integrate **the latest Google-play-service-ads SDK** in your developing application.
-
-2. A test device with Google play service installed. (Not necessarily but highly recommended)
-
-> More refer to [[AdMob Mediation Guide]].
-
 ## FAQs
 
 ### Which character encoding does Ad SDK use?

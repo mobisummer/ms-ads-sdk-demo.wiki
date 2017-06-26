@@ -1,7 +1,6 @@
 **[EN]**
 
 - [[Getting Started]]
-- [[Mediation Guide]]
 - [[Initialize SDK]]
 - [[Banners]]
 - [[Interstitial]]
@@ -14,7 +13,6 @@
 **[中文]**
 
 - [[新手入门]]
-- [[聚合指南]]
 - [[SDK初始化]]
 - [[横幅广告]]
 - [[插屏广告]]
