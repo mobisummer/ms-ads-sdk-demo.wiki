@@ -47,7 +47,7 @@ public Builder placementId(String placementId)
 public Builder displayInWindow()
 ```
 
-**介绍**: 设置管搞展示在悬浮窗中。
+**介绍**: 设置插屏展示在悬浮窗中。
 
 
 ***
