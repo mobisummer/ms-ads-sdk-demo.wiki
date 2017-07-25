@@ -34,9 +34,11 @@ interstitial.loadAd(adRequest);
 
 > NOTE:
 
+
 > 1. You should invoke `show()` of **InterstitialAd** when `onAdLoaded` is called back, or Interstitial will not show correctly
 
-> 2. `<PlacementId>` is a unique id for the ad placement, please get it from your BD
+
+> 1. `<PlacementId>` is a unique id for the ad placement, please get it from your BD
 
 ## DEMO
 
@@ -46,7 +48,7 @@ Once you run the [demo project][demo-project-link] and show the interstitial ad,
 
 ## Next Steps
 
-- Follow our guide on [[Native Ads]] to add native ads in your app.
+- Follow our guide on [[Half Window Interstitial]] to add Half Window Interstitial ads in your app.
 
 - See [[FAQ]] to know about the frequently asked questions.
 
