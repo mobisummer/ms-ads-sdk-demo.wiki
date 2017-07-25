@@ -36,13 +36,15 @@ AdRequest request = AdRequest.newBuilder()
                             .placementId(PLACEMENT_ID)
                             .withOption(adRequestOption)
                             .build();
-mInterstitialAd.loadAd(request);
+interstitial.loadAd(request);
 ```
 
 > NOTE:
 
 
+
 > 1. You should invoke `show()` of **InterstitialAd** when `onAdLoaded` is called back, or Interstitial will not show correctly
+
 
 
 > 1. `<PlacementId>` is a unique id for the ad placement, please get it from your BD
@@ -55,7 +57,7 @@ Once you run the [demo project][demo-project-link] and show the interstitial ad,
 
 ## Next Steps
 
-- Follow our guide on [[Native Ads]] to add native ads in your app.
+- Follow our guide on [[App Start]] to add App Start ads in your app.
 
 - See [[FAQ]] to know about the frequently asked questions.
 

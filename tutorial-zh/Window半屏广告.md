@@ -36,7 +36,7 @@ AdRequest request = AdRequest.newBuilder()
                             .placementId(PLACEMENT_ID)
                             .withOption(adRequestOption)
                             .build();
-mInterstitialAd.loadAd(request);
+interstitial.loadAd(request);
 ```
 
 > 注意:
@@ -57,7 +57,7 @@ mInterstitialAd.loadAd(request);
 
 ## 后续步骤
 
-- 查看 [[原生广告]] 以了解原生广告的接入
+- 查看 [[应用启动广告]] 以了解应用启动广告的接入
 
 - 查看 [[常见问题]] 以了解接入过程中常见问题的解决方法
 

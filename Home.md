@@ -22,7 +22,7 @@ Currently, SDK supports:
 
 1. **Banner**
 
-      Banner ad is provided to dvelopers in the form of Android View. Developers can set its placement and size with great flexibility. 
+     Banner ad is provided to dvelopers in the form of Android View. Developers can set its placement and size with great flexibility. 
 
 2. **Interstitial**
 
@@ -32,7 +32,11 @@ Currently, SDK supports:
 
     Half Window Interstitial ad is displayed in the form of an inserted UI (half window UI). Users need to interact with the UI before they go back to the app interface. 
 
-4. **Native Ads**
+4. **App Start**
+
+    App Start ad is displayed in the form of an inserted UI (whold Window/Activity UI) with count down.
+
+5. **Native Ads**
 
     Native ad is a type of ads customized by developers with ad materials (text, images) are provided.
 
@@ -43,6 +47,7 @@ Currently, SDK supports:
 - [[Banners]]
 - [[Interstitial]]
 - [[Half Window Interstitial]]
+- [[App Start]]
 - [[Native Ads]]
 - [[FAQ]]
 - [[API Reference]]
@@ -79,7 +84,11 @@ Currently, SDK supports:
 
     Window半屏广告是以插入型UI（半屏Window UI）的形式展现，用户需要完成该UI的交互之后才能回到应用界面。
 
-4. **原生广告**
+4. **应用启动广告**
+
+    应用启动广告是以带倒计时的全屏Window/Activity UI的形式展现，用户需要完成该UI的交互之后才能回到应用界面。
+
+5. **原生广告**
 
     原生广告则是将广告素材（文字，图片等）提供给应用开发者，由开发者自定义其展现形式的广告。
 
@@ -92,6 +101,7 @@ Currently, SDK supports:
 - [[横幅广告]]
 - [[插屏广告]]
 - [[Window半屏广告]]
+- [[应用启动广告]]
 - [[原生广告]]
 - [[常见问题]]
 - [[API说明]]
