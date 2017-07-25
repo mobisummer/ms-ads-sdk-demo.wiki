@@ -20,7 +20,7 @@ Add `dependencies` dependency (usually defined in `app/build.gradle`), more deta
 
 ```gradle
 dependencies {
-    compile 'com.mbs.sdk.rich.ads:msads:1.5.+'
+    compile 'com.mbs.sdk.rich.ads:msads:1.2.1.28'
 }
 ```
 
