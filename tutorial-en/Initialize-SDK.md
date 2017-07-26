@@ -2,7 +2,13 @@
 
 SDK **MUST be initialzed** correctly, or it may cause **error** ad request is processed.
 
-Use `MSAdsSdk.start()` in `onCreate()` of `Application` to activate and initialize Ad SDK.
+First of all, you should add following `<meta-data>` to your app's `AndroidManifest.xml` below the node `<application>`：
+
+```xml
+<meta-data android:name="appKey" android:value="<Token>"/>
+```
+
+Then use `MSAdsSdk.start()` in `onCreate()` of `Application` to activate and initialize Ad SDK.
 
 Example codes are listed below, for a complete example please refer to **[MSAdsSdkSampleApp.java][app-java]**
 
@@ -11,15 +17,13 @@ public class MyApplication extends Application {
     @Override
     public void onCreate() {
         ...
-        MSAdsSdk.start(this, <Token>);
+        MsRichSdk.start(this);
     }
 }
 ```
 
 > Note:
-
 > 1. If `Application` is not defined by the app, you need to derive one and define it in `AndroidManifest.xml`, please refer to **[AndroidManifest.xml][app-android-manifest-xml]**
-
 > 2. `<Token>` is the unique id of your application in mobisummer, you can get it from your BD.
 
 

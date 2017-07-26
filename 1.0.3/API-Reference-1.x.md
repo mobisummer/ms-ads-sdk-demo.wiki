@@ -1,6 +1,6 @@
-## MSAdsSdk
+## MsRichSdk
 
-MSAdsSDK is the initialization control class of ad SDK, which is mainly used for the initialization of SDK. It needs to be used in `Application.onCreate()`. 
+MsRichSdk is the initialization control class of ad SDK, which is mainly used for the initialization of SDK. It needs to be used in `Application.onCreate()`. 
 
 Description:
 
@@ -39,25 +39,6 @@ public Builder placementId(String placementId)
 `placement id`: corresponding pub for requested ad
 
 **Return Value**: `AdRequest.Builder` object
-
-
-***
-
-```java
-public Builder displayInWindow()
-```
-
-**Instruction**: Set ad display in float window. 
-
-
-***
-
-```java
-public Builder splashMode()
-```
-
-**Instruction**: Set ad with splash mode, which will dispear in 5 seconds.
-
 
 ***
 
@@ -193,13 +174,13 @@ Ad error message, including error code and detailed error message.
 
 Error codes, 
 
-|Error code|Corresponding Value|Meaning|
-|---|:---:|---|
-|ERROR_CODE_NETWORK_ERROR|1000|Network error|
-|ERROR_CODE_NO_FILL|1001|No match ads|
-|ERROR_CODE_INTERNAL_ERROR|1002|Internal error|
-|ERROR_CODE_SERVER_ERROR|1003|Server error|
-|ERROR_CODE_REMOTE_CLOSED|1004|Remote server is shut down|
+| Error code                | Corresponding Value | Meaning                    |
+| ------------------------- | :-----------------: | -------------------------- |
+| ERROR_CODE_NETWORK_ERROR  |        1000         | Network error              |
+| ERROR_CODE_NO_FILL        |        1001         | No match ads               |
+| ERROR_CODE_INTERNAL_ERROR |        1002         | Internal error             |
+| ERROR_CODE_SERVER_ERROR   |        1003         | Server error               |
+| ERROR_CODE_REMOTE_CLOSED  |        1004         | Remote server is shut down |
 
 ## BannerAdView
 
@@ -309,7 +290,6 @@ public List<Image> getCovers()
 **Return Value**: Ad cover `Image` object list
 
 > Note: `getCover()` and `getCovers()` are used to receive cover images. If one cover image is returned, then you can get the same cover image information from these two interfaces. If multiple images are returned, you can get one of the images with `getCover()`, and all images with `getCovers()`. Developers use `getCovers()`, when they hope to show multiple covers or that they can choose the most suitable cover from multiple images.      
-
 
 ***
 

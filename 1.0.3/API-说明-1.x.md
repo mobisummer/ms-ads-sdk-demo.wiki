@@ -1,13 +1,13 @@
-## MSAdsSdk
+## MsRichSdk
 
-MSAdsSdk是广告SDK的初始化控制类，主要用于对SDK的初始化， 必须在程序`Application`的`onCreate()`中调用。
+MsRichSdk是广告SDK的初始化控制类，主要用于对SDK的初始化， 必须在程序`Application`的`onCreate()`中调用。
 
 主要接口及参数说明:
 
 ***
 
 ```java
-public static void start(Context context, String appKey)
+public static void start(Context context)
 ```
 
 **使用**: 广告SDK的初始化函数， 在Android应用程序`Application`的`onCreate`里调用
@@ -39,26 +39,6 @@ public Builder placementId(String placementId)
 `placement id`: 要请求的广告对应的pub标识
 
 **返回值**: `AdRequest.Builder`实例对象
-
-
-***
-
-```java
-public Builder displayInWindow()
-```
-
-**介绍**: 设置插屏展示在悬浮窗中。
-
-
-***
-
-```java
-public Builder splashMode()
-```
-
-**使用**: 设置为闪屏模式，5秒钟之后自动消失。
-
-
 
 ***
 
@@ -194,13 +174,13 @@ void onAdError(Ad ad, AdError error)
 
 主要错误码如下:
 
-|错误码|对应值|含义|
-|---|:---:|---|
-|ERROR_CODE_NETWORK_ERROR|1000|网络错误|
-|ERROR_CODE_NO_FILL|1001|没有匹配的广告|
-|ERROR_CODE_INTERNAL_ERROR|1002|内部错误|
-|ERROR_CODE_SERVER_ERROR|1003|服务器错误|
-|ERROR_CODE_REMOTE_CLOSED|1004|远端被关闭|
+| 错误码                       | 对应值  | 含义      |
+| ------------------------- | :--: | ------- |
+| ERROR_CODE_NETWORK_ERROR  | 1000 | 网络错误    |
+| ERROR_CODE_NO_FILL        | 1001 | 没有匹配的广告 |
+| ERROR_CODE_INTERNAL_ERROR | 1002 | 内部错误    |
+| ERROR_CODE_SERVER_ERROR   | 1003 | 服务器错误   |
+| ERROR_CODE_REMOTE_CLOSED  | 1004 | 远端被关闭   |
 
 ## BannerAdView
 
@@ -310,7 +290,6 @@ public List<Image> getCovers()
 **返回值**: 原生广告的全部封面大图`Image`对象列表。
 
 > 注意: `getCover()`与`getCovers()`都是用来获取封面图片，如果返回的只有一张封面图片，则从这两个接口可以获取同样的封面图片信息，如果返回的有多张封面图片，则`getCover()`获取多张中的其中一张，`getCovers()`则可以获取所有封面图片。`getCovers()`的使用场景通常为开发者希望展示多张封面或者自己从多张封面中决策出最符合自己展示条件的。     
-
 
 ***
 

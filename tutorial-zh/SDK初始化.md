@@ -2,7 +2,13 @@
 
 广告SDK在使用任何广告功能前**必须初始化**，否则在广告请求是会返回**错误**。
 
-SDK初始化一般在应用程序`Application`的`onCreate()`中，通过调用`MSAdsSdk.start()`以启动和初始化广告SDK。
+首先在应用的`AndroidManifest.xml`中的`<application>`节点下添加如下的`<meta-data>` ：
+
+```xml
+<meta-data android:name="appKey" android:value="<Token>"/>
+```
+
+然后在应用程序`Application`的`onCreate()`中，通过调用`MsRichSdk.start()`以启动和初始化广告SDK。
 
 代码片段如下，还可以参考完整代码例子 **[MSAdsSdkSampleApp.java][app-java]**
 
@@ -11,15 +17,13 @@ public class MyApplication extends Application {
     @Override
     public void onCreate() {
         ...
-        MSAdsSdk.start(this, <Token>);
+        MsRichSdk.start(this);
     }
 }
 ```
 
 > 注意:
-
 > 1. 如果应用没有定义`Application`，需要自己派生一个并在`AndroidManifest.xml`中定义，可以参考 **[AndroidManifest.xml][app-android-manifest-xml]**
-
 > 2. `<Token>` 是系统为每个接入广告的应用分配的唯一标识，具体可以通过BD获取.
 
 

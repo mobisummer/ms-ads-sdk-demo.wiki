@@ -20,7 +20,7 @@ Add `dependencies` dependency (usually defined in `app/build.gradle`), more deta
 
 ```gradle
 dependencies {
-    compile 'com.mbs.sdk.rich.ads:msads:1.2.1.28'
+    compile 'com.mbs.sdk.ads:rich-ads:1.2.1.29'
 }
 ```
 
@@ -33,14 +33,14 @@ dependencies {
 2. Decompress the aar file and get the following directory layout:
 
     ```
-    msads_xxx.aar
+    rich-ads_xxx.aar
         |--(Directories)
         |--AndroidManifest.xml
         |--proguard.txt
         |--classes.jar
     ```
 
-3. Rename `classes.jar` to `msads.jar`, and move it into `libs` directory.
+3. Rename `classes.jar` to `rich-ads.jar`, and move it into `libs` directory.
 
 4. Merge `AndroidManifest.xml` into the one of developer's project.
 
